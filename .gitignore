@@ -1,0 +1,64 @@
+# Build directories
+/build/
+/build-*/
+/cmake-build-*/
+
+# Distribution / deployment output
+/dist/
+
+# Temporary / local scratch
+/.tmp/
+
+# CMake / Qt generated files
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+qrc_*.cpp
+moc_*.cpp
+ui_*.h
+*.qm
+*.qrc.depends
+
+# Object files / binaries / libraries
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.dll
+*.exe
+*.exp
+*.pdb
+
+# Logs
+*.log
+build_err.txt
+build_run.log
+gcc_err.txt
+gcc_out.txt
+errall.txt
+maincpp.err
+maincpp.out
+mainwindowcpp.err
+mainwindowcpp.out
+channelmonitorcpp.err
+channelmonitorcpp.out
+downloadworkercpp.err
+downloadworkercpp.out
+
+# Qt Creator
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.autosave
+
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj*
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+Desktop.ini
